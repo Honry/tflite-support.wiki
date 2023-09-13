@@ -37,7 +37,7 @@ one target `tflite_webnn_delegate_wasm` and generates a standalone wasm file:
 that supports external delegate (provided by Google) to load the WebNN external delegate.
 
 ### Install dependencies
-1. Install [bazel-4.2.2](https://docs.bazel.build/versions/main/install.html)
+1. Install [bazel-5.1.1](https://docs.bazel.build/versions/main/install.html)
 2. Get the code:
 ```
 git clone https://github.com/huningxin/tflite-support
